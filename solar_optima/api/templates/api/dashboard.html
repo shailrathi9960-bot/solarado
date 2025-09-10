@@ -1,0 +1,69 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - SolarOptima</title>
+    <link rel="stylesheet" href="{% static 'api/css/style.css' %}">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <h1>SolarOptima</h1>
+            <div class="user-profile">
+                <img src="https://i.pravatar.cc/40" alt="User Profile">
+            </div>
+        </header>
+
+        <main class="dashboard-main">
+            <section class="kpi-grid">
+                <div class="glass-card kpi-card">
+                    <h3>Live Solar Production</h3>
+                    <div class="kpi-value-wrapper">
+                        <span class="kpi-value">1500</span>
+                        <span class="kpi-unit">W</span>
+                    </div>
+                    <div class="kpi-icon">☀️</div>
+                </div>
+                <div class="glass-card kpi-card">
+                    <h3>Live Home Consumption</h3>
+                    <div class="kpi-value-wrapper">
+                        <span class="kpi-value">800</span>
+                        <span class="kpi-unit">W</span>
+                    </div>
+                    <div class="kpi-icon">🏠</div>
+                </div>
+                <div class="glass-card kpi-card">
+                    <h3>Battery Status</h3>
+                    <div class="kpi-value-wrapper">
+                        <span class="kpi-value">80</span>
+                        <span class="kpi-unit">%</span>
+                    </div>
+                    <div class="kpi-icon">🔋</div>
+                </div>
+                <div class="glass-card kpi-card">
+                    <h3>Grid Status</h3>
+                    <div class="kpi-value-wrapper">
+                        <span class="kpi-value">700</span>
+                        <span class="kpi-unit">W</span>
+                    </div>
+                    <div class="kpi-icon">⚡️</div>
+                </div>
+            </section>
+
+            <section class="main-content">
+                <div class="glass-card energy-flow">
+                    <h3>Energy Flow</h3>
+                    <p><i>[Energy Flow Diagram Placeholder]</i></p>
+                </div>
+                <div class="glass-card ai-plan">
+                    <h3>AI Energy Plan</h3>
+                    <p><i>[AI Energy Plan Placeholder]</i></p>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="{% static 'api/js/script.js' %}"></script>
+</body>
+</html>
